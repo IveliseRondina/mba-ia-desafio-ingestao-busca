@@ -1,0 +1,21 @@
+[project]
+name = "desafio-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "langchain>=0.3.30",
+    "langchain-community>=0.3.31",
+    "langchain-google-genai>=2.1.12",
+    "langchain-openai>=0.3.35",
+    "langchain-postgres>=0.0.17",
+    "psycopg>=3.2.13",
+    "pypdf>=6.12.2",
+    "python-dotenv>=1.2.1",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.31.0",
+]

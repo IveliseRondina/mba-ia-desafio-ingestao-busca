@@ -1,3 +1,30 @@
+# --- Security & Secrets ---
+# Bloqueio total de chaves e variáveis de ambiente
 .env
-/venv
-__pycache__
+
+# --- Python & Environments ---
+# Ignora o ambiente virtual e arquivos de gerenciamento de versão local
+.venv/
+__pycache__/
+*.py[cod]
+.python-version
+.env
+.z_desafio.ipynb
+uv.lock
+
+# --- Data & Documents ---
+# Bloqueia o arquivo PDF de exemplo e outros documentos sensíveis
+*.pdf
+document.pdf
+
+# --- Notebooks & Temporary Files ---
+# Ignora arquivos de checkpoint de notebooks e arquivos de rascunho
+.ipynb_checkpoints/
+z_desafio.ipynb
+
+# --- IDEs & OS ---
+# Ignora configurações específicas de editores (VSCode, PyCharm) e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
